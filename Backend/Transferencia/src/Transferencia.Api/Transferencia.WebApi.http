@@ -1,0 +1,6 @@
+@Transferencia.WebApi_HostAddress = http://localhost:5096
+
+GET {{Transferencia.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

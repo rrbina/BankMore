@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Transferencia.CoreDomain", "src\Transferencia.CoreDomain\Transferencia.CoreDomain.csproj", "{2B58817F-61EA-4D17-9132-9804BD4B422A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Transferencia.DomainServices", "src\Transferencia.DomainServices\Transferencia.DomainServices.csproj", "{E6B85FB6-6988-4C6E-9C75-5485E345D355}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Transferencia.Infrastructure", "src\Transferencia.Infrastructure\Transferencia.Infrastructure.csproj", "{16BF5B8A-CB62-494A-850B-4234DD2113A4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Transferencia.API", "src\Transferencia.Api\Transferencia.API.csproj", "{479002B7-1AFC-4A24-9631-EB3652AE6529}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Transferencia.UnitTests", "Transferencia.UnitTests\Transferencia.UnitTests.csproj", "{197F0C6A-F2AF-4814-8B55-B6F6E2624F71}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2B58817F-61EA-4D17-9132-9804BD4B422A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B58817F-61EA-4D17-9132-9804BD4B422A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B58817F-61EA-4D17-9132-9804BD4B422A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B58817F-61EA-4D17-9132-9804BD4B422A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E6B85FB6-6988-4C6E-9C75-5485E345D355}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E6B85FB6-6988-4C6E-9C75-5485E345D355}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E6B85FB6-6988-4C6E-9C75-5485E345D355}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E6B85FB6-6988-4C6E-9C75-5485E345D355}.Release|Any CPU.Build.0 = Release|Any CPU
+		{16BF5B8A-CB62-494A-850B-4234DD2113A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16BF5B8A-CB62-494A-850B-4234DD2113A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16BF5B8A-CB62-494A-850B-4234DD2113A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16BF5B8A-CB62-494A-850B-4234DD2113A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{479002B7-1AFC-4A24-9631-EB3652AE6529}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{479002B7-1AFC-4A24-9631-EB3652AE6529}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{479002B7-1AFC-4A24-9631-EB3652AE6529}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{479002B7-1AFC-4A24-9631-EB3652AE6529}.Release|Any CPU.Build.0 = Release|Any CPU
+		{197F0C6A-F2AF-4814-8B55-B6F6E2624F71}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{197F0C6A-F2AF-4814-8B55-B6F6E2624F71}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{197F0C6A-F2AF-4814-8B55-B6F6E2624F71}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{197F0C6A-F2AF-4814-8B55-B6F6E2624F71}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
